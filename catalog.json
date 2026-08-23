@@ -1,11 +1,10 @@
 {
-  "contentTag": "v0.1.0",
-  "requiresE0": "1.0",
   "course": {
     "id": "demo",
     "title": "Demo Course",
-    "feedbackRepo": "exit0/feedback"
+    "feedbackRepo": "exit0-io/feedback"
   },
+  "skills": ["demo-course-notes.md"],
   "tasks": [
     {
       "id": "T010",
